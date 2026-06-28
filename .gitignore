@@ -1,0 +1,32 @@
+# Dependencies
+node_modules/
+
+# Builds and distribution outputs
+dist/
+build/
+out/
+*.exe
+*.dll
+*.pak
+
+# Python caches and virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+ENV/
+python_engine/venv/
+python_engine/dist/
+python_engine/build/
+*.spec
+
+# Logs and system files
+*.log
+.env
+.DS_Store
+Thumbs.db
+
+# IDE settings
+.vscode/
+.idea/

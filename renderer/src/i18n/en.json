@@ -1,0 +1,15 @@
+{
+  "nav": {
+    "dashboard": "Dashboard",
+    "upload": "Upload Dataset",
+    "reports": "Reports",
+    "drafts": "Message Drafts",
+    "settings": "Settings"
+  },
+  "app": {
+    "title": "Nexus Dataset Reports",
+    "subtitle": "Automated Dataset Reporting Tool Software",
+    "status_connected": "Connected",
+    "status_connecting": "Connecting..."
+  }
+}

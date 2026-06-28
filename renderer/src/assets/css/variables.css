@@ -1,0 +1,44 @@
+:root {
+  /* Brand colors */
+  --color-primary:      #00C9A7;   /* Electric Teal */
+  --color-accent:       #F5A623;   /* Warm Amber */
+  --color-bg:           #0D1B2A;   /* Deep Navy */
+  --color-surface:      #162336;   /* Card surface */
+
+  /* Semantic colors */
+  --color-surface-2:    #1C2E42;   /* Nested card */
+  --color-text:         #E8EDF2;
+  --color-text-muted:   #8A9BB0;
+  --color-border:       #1E3448;
+  --color-success:      #22C55E;
+  --color-danger:       #EF4444;
+  --color-warning:      #F59E0B;
+  --color-info:         #3B82F6;
+
+  /* Typography */
+  --font-primary:       'Inter', system-ui, -apple-system, sans-serif;
+  --font-size-xs:       11px;
+  --font-size-sm:       13px;
+  --font-size-base:     14px;
+  --font-size-lg:       16px;
+  --font-size-xl:       20px;
+  --font-size-2xl:      26px;
+
+  /* Spacing */
+  --space-1: 4px;   --space-2: 8px;   --space-3: 12px;
+  --space-4: 16px;  --space-5: 24px;  --space-6: 32px;
+
+  /* Shape */
+  --radius-sm:    6px;
+  --radius-md:    12px;
+  --radius-lg:    20px;
+  --radius-full:  9999px;
+
+  /* Shadows */
+  --shadow-card:  0 4px 24px rgba(0, 0, 0, 0.4);
+  --shadow-glow:  0 0 20px rgba(0, 201, 167, 0.15);
+
+  /* Transitions */
+  --transition-fast:   150ms ease;
+  --transition-normal: 250ms ease;
+}

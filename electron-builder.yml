@@ -1,0 +1,36 @@
+appId: com.nexusdatasetreports.app
+productName: Nexus Dataset Reports
+copyright: Copyright © 2026 Nexus Dataset Reports
+
+directories:
+  output: dist/installer
+
+files:
+  - electron/**
+  - renderer/dist/**
+  - assets/**
+
+extraResources:
+  - from: python_engine/dist/engine
+    to: engine
+    filter: ["**/*"]
+
+win:
+  target: portable
+  icon: assets/icon.ico
+  requestedExecutionLevel: asInvoker
+
+portable:
+  artifactName: Nexus Dataset Reports ${version}.exe
+
+nsis:
+  oneClick: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: Nexus Dataset Reports
+
+publish:
+  provider: github
+  owner: your-org
+  repo: nexus-dataset-reports-releases

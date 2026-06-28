@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+polars
+google-generativeai
+reportlab
+XlsxWriter
+matplotlib
+bcrypt
+keyring
+pydantic
+python-multipart
